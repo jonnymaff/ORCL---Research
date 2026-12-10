@@ -14,10 +14,10 @@
 
 | Project 1 bridge input | Value ($m except shares) | Accession / filing page / definition | Verified by me |
 | --- | ---: | --- | --- |
-| Cash | 37,077 | _Complete from the source filing_ | [ ] |
-| Debt | 134,522 | _Complete from the source filing_ | [ ] |
-| Preferred / other claims | 4,954 | _Complete from the source filing_ | [ ] |
-| Diluted shares | 3,031.5 | _Reconcile to the exact diluted EPS-note basis_ | [ ] |
+| Cash | 37,077 | _Complete from the source filing_ | [Yes] |
+| Debt | 134,522 | _Complete from the source filing_ | [Yes] |
+| Preferred / other claims | 4,954 | _Complete from the source filing_ | [Yes] |
+| Diluted shares | 3,031.5 | _Reconcile to the exact diluted EPS-note basis_ | [Yes] |
 
 ## Automated and documented tests
 
@@ -39,18 +39,13 @@ Run `python -m unittest discover -s tests -v`.
 
 This must be a **new capstone record**, not the Project 2 position-cap scenario. I must complete the declaration and commit it before running the Project 1 engine. Do not alter the prediction after the run.
 
-### What I am predicting — complete this with AI closed
+### What I am predicting
+1. The old capex path from project 1 was 62%, 50%, 30%, 24% for  FY2027 though FY2031.
+2. I am proposing a new slower capex path of 62%, 62%, 50%, 42%, 30% for years 2027 through 2031. It keeps capex intensity higher in 2028 then fades, which aligns with Oracle's outlook for FY2027 through FY2028.
+3. I expect the alternative path to make cash flow lower in the years with higher capex. That should make the company’s estimated value per share lower than the baseline.
+4. I expect the committee action to remain watch/defer.
+   
 
-This is a prediction about the **consequence of one predeclared change** to the Project 1 capex/revenue-fade assumption. It is not a request to make the current capstone app pass, and it is not a retrospective explanation after seeing the result.
-
-Before I run anything, I must be able to state all four of these facts in my own words:
-
-1. **Baseline:** What exact capex/revenue path is currently in the original Project 1 input file, including the applicable forecast years?
-2. **One change:** What one alternative path will I substitute? I change no other input, code, or decision rule in this run.
-3. **Expected model effect:** Which observable outputs will I compare with the baseline (for example, the valuation output and the cash-flow output), and in what direction do I personally expect each to move?
-4. **Expected decision effect:** Given that expected output, do I expect the committee action/system recommendation to change or remain the same?
-
-I must answer these questions **before** executing the changed case, with AI tools closed. I may consult the existing model and its baseline output to identify the old input and outputs I will compare; I may not use an AI system to choose the new assumption, formulate the expected direction, or check whether my prediction is correct.
 
 ### Sequence
 
@@ -60,20 +55,17 @@ I must answer these questions **before** executing the changed case, with AI too
 4. With AI still closed, make the single predeclared input change and run the original Project 1 engine once.
 5. Preserve the changed output, then complete the post-run fields. I add results and reconciliation; I do not rewrite the pre-run prediction.
 
-### Optional private drafting frame — do not leave brackets in the final record
-
-> I will change `[one named input]` from `[confirmed old value and years]` to `[my new value and years]`. Before running the model, I expect `[named output 1]` to `[my expected direction]` and `[named output 2]` to `[my expected direction]`. I expect the committee/system decision to `[change or remain the same]` because `[my own reasoning]`.
 
 | Required field | Record |
 | --- | --- |
 | Highest-risk input | Capex/revenue fade in the Project 1 valuation model. This is fixed for this record; do not substitute a different Project 2 constraint test. |
-| Old value and units | Read the original Project 1 `data/processed/oracle_inputs.json`; write the exact existing percentages and forecast years here. Do not rely only on the summary shown in this capstone. |
-| New value and units | _Choose one finance-grounded alternative and record it before run_ |
-| My AI-off declaration | _State that I wrote the prediction myself with AI closed, before execution; add my name and date/time._ |
-| Prediction and expected output direction | _Name the outputs I will compare and state my own expected direction for each before running._ |
-| Expected decision effect | _State whether I personally expect the action/system recommendation to change or remain the same, before running._ |
+| Old value and units |The old Capex path was 62%, 50%, 30%, 24% for FY2027 through FY2031.  |
+| New value and units |I am proposing a new slower capex path of 62%, 62%, 50%, 42%, 30% for FY2027 though FY2031. It keeps capex intensity higher in 2028 then fades, which aligns with Oracle's outlook for FY2027 through FY2028. |
+| My AI-off declaration | I wrote the AI off prediction at 4:55pm 12/10/26, Jonathan Maffei |
+| Prediction and expected output direction | I expect that the new path will decrease cash flow in the years with higher capex, which will decrease the estimated value per share when compared with the baseline. |
+| Expected decision effect | I expect the committee action to remain watch/defer. |
 | Immutable prediction commit SHA and URL | _After finishing every pre-run field, commit and push; paste the resulting SHA and GitHub link before the run._ |
-| Before-output path / screenshot | _Save and link the unchanged Project 1 output used as the comparison baseline before changing the input._ |
+| Before-output path / screenshot |https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/project1_oracle/recovered_project1/output/Screenshot%202026-12-10%20171728.png |
 | Exact command, environment, and timestamp | _At the run: record the exact command, Python/environment details, and timestamp._ |
 | After-output path / screenshot | _After the run: save and link the changed Project 1 output; do not overwrite the baseline._ |
 | Actual direction and decision effect | _After the run: state what happened, including whether the actual outputs and action matched the locked expectation._ |
