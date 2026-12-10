@@ -1,0 +1,3 @@
+REPLACE BEFORE SUBMISSION: Corrected transcript for Video 2 — Technical walkthrough.
+
+Include the required opening AI announcement and education-only statement, README cold run, code/data flow, Project 1-to-Project 2 handoff, changed-input test, and a limitation/failure mode. Preserve this as plain text after YouTube captions are corrected.

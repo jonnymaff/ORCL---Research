@@ -1,0 +1,31 @@
+{
+  "run_label": "Default deterministic capstone run",
+  "run_command": "python -m unittest discover -s tests -v; python -m streamlit run app.py",
+  "corporate_component": {
+    "source_as_of": "2026-10-16",
+    "market_price_per_share_usd": 128.23,
+    "valuation_range_per_share_usd": [-12.96, 44.06],
+    "base_value_per_share_usd": 19.42,
+    "base_fcff_usd_millions": -21750.2,
+    "terminal_value_share": 1.0414,
+    "capex_fade": "62% to 24%; not independently validated",
+    "allocation_gate": "FAIL"
+  },
+  "investment_component": {
+    "source_as_of": "2025-12-31",
+    "proposal_net_expected_return": 0.0675,
+    "proposal_annualized_volatility": 0.0976920544,
+    "equal_weight_net_expected_return": 0.0672333333,
+    "equal_weight_annualized_volatility": 0.0955506701,
+    "return_edge": 0.0002666667,
+    "excess_volatility": 0.0021413843,
+    "risk_adjusted_policy": "FAIL: requires >=50 bps return edge and no excess volatility",
+    "source_lineage": "INCOMPLETE: classroom fixture, not retained vendor/primary-source export"
+  },
+  "integration": {
+    "orcl_sleeve_weight": 0.0,
+    "cross_component_test": "FAIL: corporate date 2026-10-16 differs from portfolio date 2025-12-31",
+    "committee_action": "DO NOT INITIATE ORCL OR PILOT THE ETF SLEEVE",
+    "system_recommendation": "DEFER / REVISE"
+  }
+}
