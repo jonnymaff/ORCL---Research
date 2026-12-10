@@ -67,9 +67,9 @@ This must be a **new capstone record**, not the Project 2 position-cap scenario.
 | Immutable prediction commit SHA and URL | _After finishing every pre-run field, commit and push; paste the resulting SHA and GitHub link before the run._ |
 | Before-output path / screenshot |https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/project1_oracle/recovered_project1/output/Screenshot%202026-12-10%20171728.png |
 | Exact command, environment, and timestamp | _At the run: record the exact command, Python/environment details, and timestamp._ |
-| After-output path / screenshot | _After the run: save and link the changed Project 1 output; do not overwrite the baseline._ |
-| Actual direction and decision effect | _After the run: state what happened, including whether the actual outputs and action matched the locked expectation._ |
-| Reconciliation or failure diagnosis | _After the run: explain any match/mismatch from model logic and preserved evidence; do not revise the original prediction._ |
+| After-output path / screenshot | https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/data/changed_capex_fade_output.json |
+| Actual direction and decision effect |FCFF was lower from 2028 onward, and estimated value per share fell from $19.42 to $17.04. This matched my expectation. I expect the recommendation to remain watch/defer; the output does not report a committee action. |
+| Reconciliation or failure diagnosis |The output used the new capex ratios. 2027 cash flow stayed the same because that year’s ratio didn’t change. Higher capex in later years lowered cash flow and value, as expected, and the balance sheet still balances. |
 
 ## AI component record and independent comparison
 
