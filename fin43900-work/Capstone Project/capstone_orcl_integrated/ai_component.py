@@ -17,6 +17,17 @@ FORBIDDEN_TERMS = {
     "invest", "investment recommendation", "should purchase", "should avoid",
 }
 
+CHALLENGE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "risk": {"type": "string"},
+        "why_it_matters": {"type": "string"},
+        "test": {"type": "string"},
+    },
+    "required": ["risk", "why_it_matters", "test"],
+    "additionalProperties": False,
+}
+
 
 def prompt_for(snapshot: dict[str, object]) -> str:
     corporate = snapshot["corporate"]
@@ -48,7 +59,18 @@ def _request(snapshot: dict[str, object], base_name: str, key_name: str, model_n
     base = os.environ[base_name].rstrip("/")
     key = os.environ[key_name]
     model = os.environ[model_name]
-    payload = json.dumps({"model": model, "messages": [{"role": "user", "content": prompt_for(snapshot)}], "temperature": 0}).encode()
+    payload = json.dumps({
+        "model": model,
+        "messages": [{"role": "user", "content": prompt_for(snapshot)}],
+        "temperature": 0,
+        # Purdue's recommended models, including gemma4:26b-a4b, are vLLM-backed.
+        # Requesting the schema makes the API return machine-parseable JSON rather
+        # than relying only on the prompt wording.
+        "response_format": {
+            "type": "json_schema",
+            "json_schema": {"name": "counterargument", "schema": CHALLENGE_SCHEMA},
+        },
+    }).encode()
     req = request.Request(base + "/chat/completions", data=payload, headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"}, method="POST")
     with request.urlopen(req, timeout=45) as response:  # nosec B310: URL is user-controlled local configuration
         body = json.loads(response.read().decode())
