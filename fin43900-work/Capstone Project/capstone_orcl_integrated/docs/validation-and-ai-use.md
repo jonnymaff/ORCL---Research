@@ -59,7 +59,7 @@ This must be a **new capstone record**, not the Project 2 position-cap scenario.
 | Required field | Record |
 | --- | --- |
 | Highest-risk input | Capex/revenue fade in the Project 1 valuation model. This is fixed for this record; do not substitute a different Project 2 constraint test. |
-| Old value and units |The old Capex path was 62%, 50%, 30%, 24% for FY2027 through FY2031.  |
+| Old value and units |The old Capex path was 62%, 50%, 39%, 30%, 24% for FY2027 through FY2031.  |
 | New value and units |I am proposing a new slower capex path of 62%, 62%, 50%, 42%, 30% for FY2027 though FY2031. It keeps capex intensity higher in 2028 then fades, which aligns with Oracle's outlook for FY2027 through FY2028. |
 | My AI-off declaration | I wrote the AI off prediction at 4:55pm 12/10/26, Jonathan Maffei |
 | Prediction and expected output direction | I expect that the new path will decrease cash flow in the years with higher capex, which will decrease the estimated value per share when compared with the baseline. |
