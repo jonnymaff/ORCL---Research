@@ -40,7 +40,7 @@ Run `python -m unittest discover -s tests -v`.
 This must be a **new capstone record**, not the Project 2 position-cap scenario. I must complete the declaration and commit it before running the Project 1 engine. Do not alter the prediction after the run.
 
 ### What I am predicting
-1. The old capex path from project 1 was 62%, 50%, 30%, 24% for  FY2027 though FY2031.
+1. The old capex path from project 1 was 62%, 50%, 39%, 30%, 24% for  FY2027 though FY2031.
 2. I am proposing a new slower capex path of 62%, 62%, 50%, 42%, 30% for years 2027 through 2031. It keeps capex intensity higher in 2028 then fades, which aligns with Oracle's outlook for FY2027 through FY2028.
 3. I expect the alternative path to make cash flow lower in the years with higher capex. That should make the company’s estimated value per share lower than the baseline.
 4. I expect the committee action to remain watch/defer.
