@@ -20,4 +20,4 @@
 - [x] Replaced the transcript placeholders with corrected plain-text transcripts.
 - [x] Added each video's title, duration, and timestamp evidence index to the manifest.
 - [x] Performed and recorded a clean cold run; reconcile every material number/date across output, memo, validation record, and videos before recording.
-- [ ] Attach the same `decision-memo.md` and `validation-and-ai-use.md` files to Brightspace and save the receipt.
+- [x] Attach the same `decision-memo.md` and `validation-and-ai-use.md` files to Brightspace and save the receipt.
