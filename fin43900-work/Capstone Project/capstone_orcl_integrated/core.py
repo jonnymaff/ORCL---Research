@@ -55,7 +55,7 @@ def corporate_gate(corporate: CorporateSnapshot) -> dict[str, object]:
     if corporate.terminal_value_share > 0.80:
         reasons.append("Terminal value exceeds 80% of enterprise value")
     if not corporate.capex_fade_independently_validated:
-        reasons.append("The capex/revenue fade from 62% to 24% has not passed the required changed-input challenge")
+        reasons.append("The capex/revenue fade has only a completed recovered-reconstruction changed-input run; the original Project 1 input remains unavailable")
     return {"pass": not reasons, "discount": valuation_discount(corporate), "reasons": reasons}
 
 
@@ -164,7 +164,7 @@ def integration_result(max_position: float = 0.35, cost_bps: float = 10.0) -> di
         "system_recommendation": system_status,
         "reversal_triggers": [
             "Refresh portfolio data with vendor/source lineage to the corporate decision date",
-            "Complete a precommitted, AI-off capex-fade changed-input test in the Project 1 engine",
+            "Recover or independently validate the original Project 1 input and review the completed AI-off capex-fade test",
             "Demonstrate sustained positive FCFF after capacity spending and stable/decreasing net debt",
             "Show a 50-bp net-return margin with no excess volatility versus equal weight after differential costs",
         ],
