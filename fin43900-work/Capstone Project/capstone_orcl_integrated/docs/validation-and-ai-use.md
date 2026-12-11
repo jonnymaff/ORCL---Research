@@ -37,8 +37,6 @@ Run `python -m unittest discover -s tests -v`.
 
 ## Locked Changed-Input Record — capex fade
 
-This must be a **new capstone record**, not the Project 2 position-cap scenario. I must complete the declaration and commit it before running the Project 1 engine. Do not alter the prediction after the run.
-
 ### What I am predicting
 1. The old capex path from project 1 was 62%, 50%, 39%, 30%, 24% for  FY2027 though FY2031.
 2. I am proposing a new slower capex path of 62%, 62%, 50%, 42%, 30% for years 2027 through 2031. It keeps capex intensity higher in 2028 then fades, which aligns with Oracle's outlook for FY2027 through FY2028.
@@ -65,8 +63,6 @@ This must be a **new capstone record**, not the Project 2 position-cap scenario.
 ## AI component record and independent comparison
 
 **Code pointers:** `ai_component.py::request_challenge`, `ai_component.py::request_independent_comparison`, and `ai_component.py::guard`.
-
-Save the exact raw outputs in an unedited local or repository evidence file without credentials. A guard pass does not establish truth. For each output, check the proposed risk/test against a named source and record what I did with it.
 
 | System | Provider/model/version | Interaction date/time | Exact prompt | Raw-output location | Guard result | Source check | Disposition and why |
 | --- | --- | --- | --- | --- | --- | --- | --- |
