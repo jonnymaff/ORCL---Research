@@ -55,7 +55,9 @@ This must be a **new capstone record**, not the Project 2 position-cap scenario.
 | Expected decision effect | I expect the committee action to remain watch/defer. |
 | Immutable prediction commit SHA and URL | [pre-run prediction](https://github.com/jonnymaff/ORCL---Research/commit/a9055f4590cab0cee2f89a745fcbf4872954a061) |
 | Before-output path / screenshot | [Baseline](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/project1_oracle/recovered_project1/output/Baseline_before_capex_fade.json) |
-| Exact command, environment, and timestamp | _At the run: record the exact command, Python/environment details, and timestamp._ |
+| Command: python recovered_project1\run_base_case.py --input recovered_project1\data\processed\Oracle_inputs.changed_capex.json --output recovered_project1\output\changed_capex_fade_output.json
+Environment: Environment: Visual Studio Code (VS Code) on Windows; integrated PowerShell terminal; Python 3.13; local recovered_project1 folder.
+Run timestamp: December 10, 2026, 5:00pm 12/10/26. |
 | After-output path / screenshot | https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/data/changed_capex_fade_output.json |
 | Actual direction and decision effect |FCFF was lower from 2028 onward, and estimated value per share fell from $19.42 to $17.04. This matched my expectation. I expect the recommendation to remain watch/defer; the output does not report a committee action. |
 | Reconciliation or failure diagnosis |The output used the new capex ratios. 2027 cash flow stayed the same because that year’s ratio didn’t change. Higher capex in later years lowered cash flow and value, as expected, and the balance sheet still balances. |
@@ -68,8 +70,8 @@ Save the exact raw outputs in an unedited local or repository evidence file with
 
 | System | Provider/model/version | Interaction date/time | Exact prompt | Raw-output location | Guard result | Source check | Disposition and why |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| A | Purdue GenAI Studio / gemma4:26b-a4b | 6:50pm 12/10/26 | [ai_component.py::prompt_for](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/ai_component.py) | [Output txt](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/output/ai-output-purdue.txt) | Passed | Verified the base FCFF of $(21,750.2)m and observed market price of $128.23 against output/visible_output.json | Qualified: the output identified a testable FCFF/valuation concern, so I checked the cited FCFF and market-price and retained only the proposed verification question |
-| B | Claude Sonnet 5.5 | 7:18pm 12/10/26 | Same prompt | [Raw output](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/ai-output-independent-retry.txt) | Passed | Verified the base FCFF of $(21,750.2)m and observed market price of $128.23 against output/visible_output.json. Confirmed the interface test is FAIL in the app. The claim that the gap may be a modeling artifact is a hypothesis, not verified evidence. | Qualified: I retained the proposed interface and FCFF-sensitivity checks, but did not treat the model-artifact explanation as a verified conclusion. |
+| A | Purdue GenAI Studio / gemma4:26b-a4b | 6:50pm 12/10/26 | [ai_component.py::prompt_for](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/ai_component.py#L31-L40) | [Output txt](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/output/ai-output-purdue.txt) | Passed | Verified the base FCFF of $(21,750.2)m and observed market price of $128.23 against output/visible_output.json | Qualified: the output identified a testable FCFF/valuation concern, so I checked the cited FCFF and market-price and retained only the proposed verification question |
+| B | Claude Sonnet 5.5 | 7:18pm 12/10/26 | Same prompt as System A | [Raw output](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/ai-output-independent-retry.txt) | Passed | Verified the base FCFF of $(21,750.2)m and observed market price of $128.23 against `output/visible_output.json`; confirmed the interface test is FAIL in the app. The modeling-artifact statement remains a hypothesis, not verified evidence. | Qualified: I retained the interface and FCFF-sensitivity checks, but did not treat the artifact explanation as a verified conclusion. |
 
 ### Comparison reflection
 
@@ -92,5 +94,5 @@ The Purdue model said to test whether the forecast FCFF turnaround could overcom
 
 ## Cold-run evidence
 
- A clean-download self-run is recorded in [cold-run-log.md](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/cold-run-
- log.md). It found the initial parent-folder path problem; the top-level launcher and README were then corrected, and the rerun passed.
+ A clean-download self-run is recorded in [cold-run-log.md](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/cold-run-log.md).
+It found the initial parent-folder path problem; the top-level launcher and README were then corrected, and the rerun passed.
