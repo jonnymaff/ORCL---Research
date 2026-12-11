@@ -30,6 +30,27 @@ The first launch may take a few minutes while Streamlit installs. If it stops, k
 
 The date mismatch is intentionally retained as the required cross-component failure test. It is not treated as an independent confirmation or silently normalized away. System approval also remains blocked when either the corporate gate or the risk-adjusted benchmark gate fails; repairing one interface field cannot turn a failed investment decision into an approval.
 
+## Run locally
+
+For the one-click Windows route, use `run_app.bat` above. To run commands manually, open PowerShell at the repository root
+(the folder named `ORCL---Research`). Run every command below from the folder containing
+this README, `app.py`, and `requirements.txt`:
+
+```powershell
+Set-Location ".\fin43900-work\Capstone Project\capstone_orcl_integrated"
+Get-ChildItem README.md, app.py, requirements.txt, tests
+```
+
+The confirmation command should list all four items. Then run:
+
+```powershell
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python -m streamlit run app.py
+```
+
+The visible output is the running dashboard. With the default controls (35% ETF maximum position; 10 bps trading cost), it shows a 0% ORCL sleeve, a passing Project 2 ETF mandate, and a failing date-interface test. Tighten the ETF maximum position to 30% to reproduce the Project 2 mandate failure; this is not yet the capstone Locked Changed-Input Record.
+
 ## Repository map
 
 | Path | Purpose |
@@ -61,6 +82,6 @@ Set `PURDUE_GENAI_API_BASE`, `PURDUE_GENAI_API_KEY`, and `PURDUE_GENAI_MODEL` lo
 - The Project 1 valuation inputs and Project 2 fixture are historical classroom artifacts, not live market data.
 - The components have different decision dates; therefore the system is not approved for decision use as submitted.
 - Base-case valuation is especially sensitive to terminal assumptions; the Project 1 snapshot reports terminal value above 100% of enterprise value.
-- Approval requires refreshed point-in-time portfolio inputs, a new end-to-end changed-input test, and evidence of durable positive FCFF and stable/decreasing net debt.
+- The AI-off capex-fade changed-input record was completed on a recovered reconstruction. Approval still requires recovery or independent validation of the original Project 1 input, refreshed point-in-time portfolio inputs, and evidence of durable positive FCFF and stable/decreasing net debt.
 
 Source artifacts retained in the prior work: [Project 1 ORCL report](https://github.com/jonnymaff/ORCL---Research/blob/main/Oracle-research/Oracle_2026-09-03_report.md) and [Project 2 repository materials](https://github.com/jonnymaff/ORCL---Research/tree/main/fin43900-work/Project%202/project2-investment-management).
