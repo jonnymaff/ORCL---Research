@@ -22,6 +22,17 @@ The date mismatch is intentionally retained as the required cross-component fail
 
 ## Run locally
 
+After cloning or downloading the repository, open PowerShell at the repository root
+(the folder named `ORCL---Research`). Run every command below from the folder containing
+this README, `app.py`, and `requirements.txt`:
+
+```powershell
+Set-Location ".\fin43900-work\Capstone Project\capstone_orcl_integrated"
+Get-ChildItem README.md, app.py, requirements.txt, tests
+```
+
+The confirmation command should list all four items. Then run:
+
 ```powershell
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
