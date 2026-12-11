@@ -29,8 +29,8 @@ The Markdown files attached to Brightspace must be the same frozen files linked 
 
 ## Frozen-file checklist
 
-- [ ] I opened every repository link while logged out.
-- [ ] I opened every YouTube link while logged out and confirmed it is Unlisted or Public, never Private.
-- [ ] The three corrected transcripts above match the final uploaded videos.
-- [ ] The linked README, decision memo, validation record, visible output, and videos contain consistent dates, figures, and decisions.
-- [ ] I attached the same final `decision-memo.md` and `validation-and-ai-use.md` files to Brightspace and saved the submission receipt.
+- [Yes] I opened every repository link while logged out.
+- [Yes] I opened every YouTube link while logged out and confirmed it is Unlisted or Public, never Private.
+- [Yes] The three corrected transcripts above match the final uploaded videos.
+- [Yes] The linked README, decision memo, validation record, visible output, and videos contain consistent dates, figures, and decisions.
+- [Yes] I attached the same final `decision-memo.md` and `validation-and-ai-use.md` files to Brightspace and saved the submission receipt.
