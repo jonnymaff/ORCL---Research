@@ -7,8 +7,10 @@
 ## Start here (Windows)
 
 1. Download this repository as a ZIP from GitHub and extract it to a new folder.
-2. In File Explorer, search inside the extracted folder for `run_app.bat`.
-3. Double-click `run_app.bat`. It installs the required package, runs the tests, and starts the dashboard from the correct folder automatically.
+2. In the top-level extracted `ORCL---Research` folder, double-click `RUN_CAPSTONE.bat`.
+3. The launcher opens the capstone's `run_app.bat`, which installs the required package, runs the tests, and starts the dashboard from the correct folder automatically.
+
+If `RUN_CAPSTONE.bat` is unavailable, search inside the extracted folder for `run_app.bat` and double-click it instead.
 
 The first launch may take a few minutes while Streamlit installs. If it stops, keep the command window open and record the first error message in `docs/cold-run-log.md`.
 
@@ -56,7 +58,10 @@ The visible output is the running dashboard. With the default controls (35% ETF 
 | `app.py` | Streamlit decision interface and visible output |
 | `core.py` | Deterministic corporate-to-allocation handoff, mandate calculation, and interface test |
 | `ai_component.py` | Required guarded generative-AI counterargument component |
+| `run_app.bat` | One-click Windows launcher for this capstone folder |
+| `RUN_CAPSTONE.bat` at repository root | One-click Windows launcher visible immediately after extracting the full repository ZIP |
 | `tests/test_core.py` | Reproducible corporate-gate, integration, benchmark, and changed-constraint tests |
+| `tests/test_ai_component.py` | Tests for JSON-schema guard, advice-language rejection, and normal finance wording |
 | `docs/decision-memo.md` | Committee decision and evidence trail |
 | `docs/validation-and-ai-use.md` | Validation record, AI-use disclosure, and completion checklist |
 | `docs/launch-post.md` | Required product-story draft; publication is optional |
