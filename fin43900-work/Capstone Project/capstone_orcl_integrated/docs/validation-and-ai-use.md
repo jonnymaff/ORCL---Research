@@ -33,7 +33,7 @@ Run `python -m unittest discover -s tests -v`.
 | Return-edge stress | Proposal return -50 bps makes proposal trail equal weight | Deterministic unit test passes |
 | Cost/turnover stress | 70% proposal turnover at 50 bps makes proposal trail equal weight | Deterministic unit test passes |
 | Correlation stress | 0.90 equity correlation increases proposal volatility | Deterministic unit test passes |
-| AI output guard | Only the exact three-field, bounded, no-advice JSON schema is displayed | Deterministic unit tests pass; execution evidence remains required below |
+| AI output guard | Only the exact three-field, bounded, no-advice JSON schema is displayed | Deterministic unit tests pass; live Purdue and independent-system evidence appears below |
 
 ## Locked Changed-Input Record — capex fade
 
@@ -64,8 +64,8 @@ This must be a **new capstone record**, not the Project 2 position-cap scenario.
 | My AI-off declaration | I wrote the AI off prediction at 4:55pm 12/10/26, Jonathan Maffei |
 | Prediction and expected output direction | I expect that the new path will decrease cash flow in the years with higher capex, which will decrease the estimated value per share when compared with the baseline. |
 | Expected decision effect | I expect the committee action to remain watch/defer. |
-| Immutable prediction commit SHA and URL | _After finishing every pre-run field, commit and push; paste the resulting SHA and GitHub link before the run._ |
-| Before-output path / screenshot |https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/project1_oracle/recovered_project1/output/Screenshot%202026-12-10%20171728.png |
+| Immutable prediction commit SHA and URL | [pre-run prediction](https://github.com/jonnymaff/ORCL---Research/commit/a9055f4590cab0cee2f89a745fcbf4872954a061) |
+| Before-output path / screenshot | [Baseline](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/project1_oracle/recovered_project1/output/Baseline_before_capex_fade.json) |
 | Exact command, environment, and timestamp | _At the run: record the exact command, Python/environment details, and timestamp._ |
 | After-output path / screenshot | https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/data/changed_capex_fade_output.json |
 | Actual direction and decision effect |FCFF was lower from 2028 onward, and estimated value per share fell from $19.42 to $17.04. This matched my expectation. I expect the recommendation to remain watch/defer; the output does not report a committee action. |
@@ -79,7 +79,7 @@ Save the exact raw outputs in an unedited local or repository evidence file with
 
 | System | Provider/model/version | Interaction date/time | Exact prompt | Raw-output location | Guard result | Source check | Disposition and why |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| A | Purdue GenAI Studio / gemma4:26b-a4b | 6:50pm 12/10/26 | [prompt](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/data/Screenshot%202026-12-10%20185031.png) | [Screenshot Link](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/data/Screenshot%202026-12-10%20185031.png) | Passed | Verified the base FCFF of $(21,750.2)m and observed market price of $128.23 against output/visible_output.json | Qualified: the output identified a testable FCFF/valuation concern, so I checked the cited FCFF and market-price and retained only the proposed verification question |
+| A | Purdue GenAI Studio / gemma4:26b-a4b | 6:50pm 12/10/26 | [ai_component.py::prompt_for](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/ai_component.py) | [Output txt](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/output/ai-output-purdue.txt) | Passed | Verified the base FCFF of $(21,750.2)m and observed market price of $128.23 against output/visible_output.json | Qualified: the output identified a testable FCFF/valuation concern, so I checked the cited FCFF and market-price and retained only the proposed verification question |
 | B |Claude Sonnet 5.5 | 7:18pm 12/10/26 | Same prompt | [Raw output](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/ai-output-independent-retry.txt) | Passed | Verified the base FCFF of $(21,750.2)m and observed market price of $128.23 against output/visible_output.json. Confirmed the interface test is FAIL in the app. The
 claim that the gap may be a modeling artifact is a hypothesis, not verified evidence. | Qualified: I retained the proposed interface and FCFF-sensitivity checks, but did not treat the model-artifact explanation as a verified conclusion. |
 
@@ -91,7 +91,8 @@ The Purdue model said to test whether the forecast FCFF turnaround could overcom
 
 | Claim | Decision use | Source/as-of | Test/result | Reversal trigger |
 | --- | --- | --- | --- | --- |
-| No ORCL initiation | Corporate allocation gate | Project 1; 2026-10-16 | Value below market, negative FCFF, terminal-value dependence, untested capex fade | Positive FCFF, validated capex fade, stable/decreasing net debt |
+| No ORCL initiation | Corporate allocation gate | Project 1; 2026-10-16 | Value below market, negative FCFF, terminal-value dependence; AI-off recovered-reconstruction capex-fade run completed and matched the predicted lower-value direction; original Project 1 input
+  remains unavailable | Positive FCFF, validated capex fade, stable/decreasing net debt |
 | No ETF pilot | Risk-adjusted benchmark gate | Project 2 fixture; 2025-12-31 | 2.7-bp edge, 21-bp excess volatility; stresses do not clear policy | At least 50-bp margin with no excess volatility after sourced refresh |
 | No system approval | Interface and lineage gate | Both components | Date mismatch and incomplete input provenance | Common-date, source-complete refresh and rerun |
 
@@ -103,4 +104,4 @@ The Purdue model said to test whether the forecast FCFF turnaround could overcom
 
 ## Cold-run evidence
 
-Complete [cold-run-log.md](cold-run-log.md) with an independent reviewer's environment, exact command, elapsed time, first failure, resolution, and visible-output location. The final package must not describe a planned run as completed.
+Complete [cold-run-log.md]([cold-run-log.md](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/cold-run-log.md)) with an independent reviewer's environment, exact command, elapsed time, first failure, resolution, and visible-output location. The final package must not describe a planned run as completed.
