@@ -4,6 +4,14 @@
 >
 > **Education only — not investment advice.** This is a classroom analysis system, not a solicitation, recommendation, or individualized investment recommendation.
 
+## Start here (Windows)
+
+1. Download this repository as a ZIP from GitHub and extract it to a new folder.
+2. In File Explorer, search inside the extracted folder for `run_app.bat`.
+3. Double-click `run_app.bat`. It installs the required package, runs the tests, and starts the dashboard from the correct folder automatically.
+
+The first launch may take a few minutes while Streamlit installs. If it stops, keep the command window open and record the first error message in `docs/cold-run-log.md`.
+
 ## Committee decision
 
 **Action:** Do not initiate an ORCL position or pilot the defensive-factor ETF sleeve. The ETF proposal passes its mechanical mandate but fails the capstone risk-adjusted policy: it has more volatility than equal weight and does not clear a 50-basis-point net-return margin.
@@ -22,7 +30,7 @@ The date mismatch is intentionally retained as the required cross-component fail
 
 ## Run locally
 
-After cloning or downloading the repository, open PowerShell at the repository root
+For the one-click Windows route, use `run_app.bat` above. To run commands manually, open PowerShell at the repository root
 (the folder named `ORCL---Research`). Run every command below from the folder containing
 this README, `app.py`, and `requirements.txt`:
 
