@@ -26,6 +26,14 @@ class AiGuardTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             guard(json.dumps({"risk": "missing required fields"}))
 
+    def test_allows_non_advice_use_of_holding(self):
+        raw = json.dumps({
+            "risk": "A cash-flow assumption may be unsupported.",
+            "why_it_matters": "The valuation is sensitive to the assumption.",
+            "test": "Rerun the calculation holding all else fixed.",
+        })
+        self.assertEqual(guard(raw)["test"], "Rerun the calculation holding all else fixed.")
+
 
 if __name__ == "__main__":
     unittest.main()
