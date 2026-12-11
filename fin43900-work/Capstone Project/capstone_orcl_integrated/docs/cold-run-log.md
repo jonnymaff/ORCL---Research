@@ -1,10 +1,8 @@
 # Cold-Run Log
 
-Use this record when a reviewer who did not build the system runs it from the README. Do not replace an observed failure with a cleaned-up retelling.
-
 | Date | Reviewer / environment | Command | Elapsed time | First failure, if any | Resolution or limitation | Visible-output location | Result |
 | --- | --- | --- | ---: | --- | --- | --- | --- |
-| _Complete before submission_ |  | `python -m pip install -r requirements.txt` then `python -m streamlit run app.py` |  |  |  | `output/visible_output.json` and running dashboard |  |
+| 12/10/26 | Jonathan Maffei |  Double-clicked RUN_CAPSTONE.bat from the extracted repository’s top-level folder | 2 Minutes | Initial manual attempt started from the parent extracted folder, so requirements.txt and tests were not found | Added a top-level RUN_CAPSTONE.bat, a capstone run_app.bat, and clearer README instructions. The launcher set the correct folder automatically. | Running Streamlit dashboard; output/visible_output.json | Pass |
 
 ## Access checks
 
