@@ -1,3 +1,28 @@
-REPLACE BEFORE SUBMISSION: Corrected transcript for Video 1 — How the system was built with AI.
+# Video 1 Transcript - AI Use and Research Evolution
 
-Include the required opening AI announcement and education-only statement, the actual AI output shown, its validation/disposition, and the date-interface conclusion. Preserve this as plain text after YouTube captions are corrected.
+**Speaker:** Jonathan Richard Maffei  
+**Duration:** approximately 4:00
+
+**0:00 - 0:43**
+
+All right, welcome to my Video 1 for the capstone project. Before reviewing the project, I want to state that I used Codex for code scaffolding and documentation review. I also used Purdue GenAI Studio and Claude for proposed guarded counterarguments. I own the analysis, the decision, and everything that follows in this project. This is a classroom analysis system, not investment advice or a recommendation.
+
+**0:43 - 1:11**
+
+The system recommendation is to defer and revise. The system does not initiate ORCL or pilot the ETF sleeve. The corporate result is sensitive because the base valuation is $19.42 per share versus the observed market price of $128.23.
+
+**1:11 - 1:57**
+
+I will now show the Purdue GenAI Studio output. It raised a useful question: whether the projected FCFF turnaround is sufficient to support the observed market price. I did not accept this as evidence. I checked the base FCFF of negative $21.75 billion and the $128.23 market price against the visible output. That is why I classified the output as qualified.
+
+**1:57 - 2:47**
+
+I will now show the independent AI output from Claude. It raised a different question about the large valuation gap: whether it could result from the failed cross-component interface or an error in the model. I verified that the app reports the interface test as FAIL and checked the FCFF and market-price figures. The claim that the gap is a modeling problem remains a hypothesis, so I qualified it rather than accepting it entirely.
+
+**2:47 - 3:36**
+
+I will now show what I checked in the visible-output JSON and the validation record. I specifically checked the changed-capex output. FCFF was negative $21.75 billion in 2027, negative $22.65 billion in 2028, negative $9.58 billion in 2029, positive $1.14 billion in 2030, and positive $17.84 billion in 2031. The estimated value was $17.04 per share, which is $2.38 below the frozen baseline of $19.42.
+
+**3:36 - 4:00**
+
+In conclusion, the two systems helped identify different questions to check. Neither system supplied sources, evidence, or proof of the valuation conclusion. My source checks and changed-input record set the limits of what I can claim. The recommendation remains defer and revise until the original input is recovered or independently validated, portfolio inputs are refreshed to a common decision date, and cash conversion is supported by more concrete evidence.

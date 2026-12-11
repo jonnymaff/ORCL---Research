@@ -1,3 +1,42 @@
-REPLACE BEFORE SUBMISSION: Corrected transcript for Video 3 — Committee presentation.
+# Video 3 Transcript - Committee Presentation
 
-Open the actual recording with the running system, then include the required AI announcement and education-only statement, two-part recommendation, conditions, risks, reversal triggers, and committee ask. Preserve this as plain text after YouTube captions are corrected.
+**Speaker:** Jonathan Richard Maffei  
+**Duration:** approximately 6:13
+
+**0:00 - 0:33**
+
+All right, welcome to the third and final video for the capstone: the committee decision. I want to start by saying that I used Codex for coding, scaffolding, and documentation review. I used Purdue GenAI Studio and Claude for counterargument prompts. I own the analysis and decision-making behind the project. This is purely educational and is not investment advice.
+
+**0:33 - 1:30**
+
+Starting with the live dashboard, the system combines a corporate valuation and cash-conversion gate with a separate ETF mandate and benchmark gate. The default run assigns 0% ORCL sleeve capacity, rejects the ETF pilot, and reports DEFER / REVISE.
+
+The system is designed to block actions when the underlying evidence is not reliable enough for committee use. Because there are problems with the initial data and project inputs, the dashboard returns DEFER / REVISE rather than creating data, evidence, or a false-positive result.
+
+**1:30 - 2:23**
+
+Moving into the decision memo, the observed ORCL market price is $128.23 per share and the frozen base valuation is $19.42 per share, with a downside/base/upside range of negative $12.96 to $44.06. Base FCFF is negative $21.75 billion after capacity spending. Terminal value is 104.14% of enterprise value.
+
+These figures do not prove a future price. They show that the decision is highly dependent on cash conversion and assumptions within the model.
+
+**2:23 - 3:03**
+
+The proposed ETF sleeve has 6.75% net expected return and 9.77% volatility. Equal weight has 6.72% return and 9.56% volatility. The proposal's 2.7-basis-point expected-return edge is far below the required 50-basis-point margin and comes with 21 basis points more volatility. It may pass mechanical mandates at 35%, but it does not earn a committee pilot.
+
+**3:03 - 3:47**
+
+Moving back to the dashboard, the two components have a material date mismatch. Corporate evidence is dated October 16, 2026, while the ETF fixture is dated December 31, 2025. The ETF CSV is reproducible for this classroom project, but its underlying vendor data is not retained. Rather than silently combine mixed-date data, the system blocks approval and returns the DEFER / REVISE conclusion.
+
+**3:47 - 4:57**
+
+Moving to the validation record, I completed an AI-off Locked Changed-Input Record using a slower capex path through 2031. It keeps capex intensity higher in 2028 and then fades. I expected the path to make cash flow lower in the years with higher capex and make the company's estimated value per share lower than the baseline.
+
+The actual result showed lower FCFF from 2028 onward and a reduction in estimated value per share from $19.42 to $17.04. This matched my expectation, and the recommendation remained watch/defer. The output itself does not report a committee action.
+
+**4:57 - 5:41**
+
+In the evidence graph, I would revisit the decision only if the original input is recovered or independently validated, the ETF inputs are refreshed to a common decision date with retained sources, FCFF becomes durably positive after capacity spending, and net debt stabilizes or declines. For the ETF sleeve, refreshed evidence must show at least a 50-basis-point expected-return margin with no excess volatility relative to equal weight.
+
+**5:41 - 6:13**
+
+In conclusion, I am not asking the committee to authorize an ORCL position, an ETF pilot, or approval of the system. Before that could happen, the inputs would need to be revisited and repaired. Even with invalid or incomplete inputs, the dashboard explains why it returns its result rather than giving unsupported projections that could lead to a poor investment decision.

@@ -1,3 +1,38 @@
-REPLACE BEFORE SUBMISSION: Corrected transcript for Video 2 — Technical walkthrough.
+# Video 2 Transcript - Technical Walkthrough
 
-Include the required opening AI announcement and education-only statement, README cold run, code/data flow, Project 1-to-Project 2 handoff, changed-input test, and a limitation/failure mode. Preserve this as plain text after YouTube captions are corrected.
+**Speaker:** Jonathan Richard Maffei  
+**Duration:** approximately 6:21
+
+**0:04 - 0:25**
+
+All right, welcome to Video 2, the technical breakdown. Before getting into this, I want to say that Codex assisted with code scaffolding, documentation, and review prompts. Purdue GenAI Studio and Claude were also used for guarded counterarguments. The analysis, checks, and decisions are mine.
+
+**0:25 - 1:33**
+
+This is not investment advice; it is purely for classroom use. We will start in the GitHub README. A person who has never seen the project can download the repository ZIP from GitHub, extract it to a new folder anywhere on the local computer, open the extracted `ORCL---Research` folder, and double-click `RUN_CAPSTONE.bat`. This opens the terminal and runs the project automatically.
+
+**1:33 - 2:09**
+
+The terminal runs nine passing tests and then opens the app in the browser. These tests verify the default decision, failure conditions, the 35% versus 30% position-limit behavior, return and cost stresses, correlation stresses, and the AI-output guard. The purpose is to make the logic repeatable rather than relying on a result from one point in time.
+
+**2:09 - 2:58**
+
+Moving to the dashboard, the default result assigns 0% ORCL sleeve capacity, does not pilot the ETF sleeve, and returns DEFER / REVISE for the system. The corporate component is dated October 16, 2026, while the ETF fixture is dated December 31, 2025. The system keeps that date mismatch visible and blocks approval rather than silently combining mismatched inputs and creating a false-positive result.
+
+**2:58 - 3:40**
+
+Next, I briefly show `core.py`. The integration is a gate, not a simple score. The corporate valuation and cash-conversion result passes a capacity decision into an allocation layer. A failed corporate gate sets ORCL capacity to 0%, which is what appeared on the dashboard.
+
+**3:40 - 4:20**
+
+Returning to the dashboard, at a 35% maximum ETF position the mechanical mandate passes. Tightening only that limit to 30% fails because USMV remains 35%. Other tests cut the proposal return, increase turnover costs, and raise equity correlation. Those stresses challenge the expected-return edge rather than merely repeating the base case.
+
+**4:20 - 5:48**
+
+I then move to the validation record and the Locked Changed-Input Record. The old Project 1 capex path was changed to a slower path for 2027 through 2031. The alternative keeps capex intensity higher in 2028 before it fades. I predicted that the alternate path would lower cash flow in the years with higher capex, lower estimated value per share relative to the baseline, and leave the committee action at watch/defer.
+
+The changed result reduced estimated value per share from $19.42 to $17.04 and matched the predicted direction. This is evidence about the recovered reconstruction. The original Project 1 input remains unavailable.
+
+**5:48 - 6:21**
+
+For limitations, the system is reproducible but not approved for real-world decision use. Approval requires recovery or independent validation of the original input, sourced point-in-time ETF inputs on a common decision date, evidence of durable positive FCFF, and stable or decreasing net debt. My committee recommendation is to authorize repair and rerun work, not an ORCL position or ETF pilot.
