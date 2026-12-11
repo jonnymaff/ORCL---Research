@@ -17,7 +17,7 @@
 | Cash | 37,077 | 10-Q accession 0001193125-26-389274, p. 33: cash, cash equivalents, and marketable securities as of August 31, 2026 | [Yes] |
 | Debt | 134,522 |Same 10-Q, pp. 1 and 12: a calculated total: $7,625m current borrowings + $117,712m noncurrent borrowings + $9,185m finance lease liabilities. Label it debt including finance leases; the filing reports borrowings alone as $125,337m | [Yes] |
 | Preferred / other claims | 4,954 | Same 10-Q, p. 1: the reported preferred-stock and additional-paid-in-capital balance for Oracle’s 6.50% Series D mandatory convertible preferred stock as of August 31, 2026. | [Yes] |
-| Diluted shares | 3,031.5 | 	This is not the diluted EPS-note figure. It is common shares outstanding and entitled to vote on September 21, 2026: DEF 14A accession 0001193125-26-402816, p. 94 | [Yes] |
+| Diluted shares | 3,031.5 | 	This is not the diluted EPS-note figure. It is common shares outstanding and entitled to vote on September 21, 2026: DEF 14A accession 0001193125-26-402816, p. 94 | [No] |
 
 ## Automated and documented tests
 
