@@ -7,14 +7,14 @@
 - [x] Material corporate-to-allocation input handoff and a visible cross-component failure test.
 - [x] AI component named by file/function with output guards and manual fallback instructions.
 - [x] Decision memo, validation record, launch-post draft, manifest, visible output, and video outline in `docs/`.
-- [ ] Complete the actual Purdue/manual AI run, source check, and disposition in `validation-and-ai-use.md`.
+- [x] Completed the Purdue and independent-system AI runs, source checks, and qualified dispositions in `validation-and-ai-use.md`.
 - [x] Personally wrote and committed the AI-off prediction before the recovered-reconstruction changed-input run.
 - [x] Executed that run with AI closed; preserved before/after outputs and recorded the reconciliation and recovery limitation.
 - [ ] Refresh the portfolio fixture or explicitly defend the system defer/revise conclusion with the date mismatch still visible.
 
 ## Submission mechanics
 
-- [ ] Push this folder to the submission repository and replace every manifest placeholder with a stable GitHub link.
+- [ ] Replace every manifest placeholder with a stable GitHub or YouTube link after recording.
 - [ ] Record the three face-on-camera videos: 6 minutes, 10 minutes, and 8 minutes maximum.
 - [ ] Make videos Unlisted or Public, never Private; enable and correct captions.
 - [ ] Replace the three transcript placeholders with corrected plain-text transcripts.

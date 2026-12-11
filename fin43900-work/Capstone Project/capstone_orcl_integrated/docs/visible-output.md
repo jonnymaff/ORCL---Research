@@ -21,4 +21,4 @@
 | Committee action | Do not initiate ORCL or pilot the ETF sleeve |
 | System recommendation | DEFER / REVISE |
 
-The result is a decision boundary, not a live recommendation. Before submission, replace this run label with the final cold-run timestamp and retain a screenshot/application capture showing the same material inputs, as-of dates, and action.
+The result is a decision boundary, not a live recommendation. The clean-download run and its first-failure resolution are recorded in `docs/cold-run-log.md`. Retain an application capture showing the same material inputs, as-of dates, and action when recording the technical walkthrough.
