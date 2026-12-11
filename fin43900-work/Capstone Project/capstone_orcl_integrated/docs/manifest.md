@@ -1,30 +1,36 @@
-# Capstone Submission Manifest — Complete After Push and Recording
+# Capstone Submission Manifest
 
-Replace every bracketed placeholder with a working GitHub or YouTube link. The written files submitted to Brightspace must be the same frozen Markdown files linked here.
+The Markdown files attached to Brightspace must be the same frozen files linked below. Verify every repository and video link while logged out before submitting.
 
 | Row | Required item | Location | Status |
 | ---: | --- | --- | --- |
-| 1 | Repository | `[repository URL]` | Pending push |
-| 2 | README and runnable source | `[README URL]` | Pending push |
-| 3 | Visible executed output | `[output/visible_output.json URL]` | Push and verify it opens cold |
-| 4 | Decision memo | `[docs/decision-memo.md URL]` | Pending push |
-| 5 | Validation and AI-use record | `[docs/validation-and-ai-use.md URL]` | Complete personal records first |
-| 6 | Video 1 — AI/research evolution (≤6:00) | `[YouTube URL]` | Record |
-| 7 | Video 1 corrected transcript | `[docs/transcript-video-1.txt URL]` | Replace placeholder |
-| 8 | Video 2 — technical walkthrough (≤10:00) | `[YouTube URL]` | Record |
-| 9 | Video 2 corrected transcript | `[docs/transcript-video-2.txt URL]` | Replace placeholder |
-| 10 | Video 3 — committee presentation/live system opening (≤8:00) | `[YouTube URL]` | Record |
-| 11 | Video 3 corrected transcript | `[docs/transcript-video-3.txt URL]` | Replace placeholder |
-| 12 | Launch-post draft | `[docs/launch-post.md URL]` | Pending push |
-| 13 | AI-component pointer | `ai_component.py::request_challenge`; validation: `docs/validation-and-ai-use.md` | Implemented; execution evidence pending |
-| 14 | Cold-run / access confirmation | `[cold-run evidence URL or README section]` | Run from clean environment |
+| 1 | Repository | [ORCL---Research](https://github.com/jonnymaff/ORCL---Research) | Published; verify logged-out access |
+| 2 | README and runnable source | [Capstone README](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/README.md) | Published; verify README is present and opens |
+| 3 | Visible executed output | [visible_output.json](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/output/visible_output.json) | Published |
+| 4 | Decision memo | [decision-memo.md](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/decision-memo.md) | Published |
+| 5 | Validation and AI-use record | [validation-and-ai-use.md](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/validation-and-ai-use.md) | Published |
+| 6 | Video 1 - AI use and research evolution (4:00) | [YouTube video](https://youtu.be/8brvHftIQd0) | Uploaded; verify Unlisted or Public and logged-out access |
+| 7 | Video 1 corrected transcript | [transcript-video-1.txt](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/transcript-video-1.txt) | Upload corrected final transcript |
+| 8 | Video 2 - Technical walkthrough (6:21) | [YouTube video](https://youtu.be/_kZ37F0f7JQ) | Uploaded; verify Unlisted or Public and logged-out access |
+| 9 | Video 2 corrected transcript | [transcript-video-2.txt](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/transcript-video-2.txt) | Upload corrected final transcript |
+| 10 | Video 3 - Committee presentation (6:13) | [YouTube video](https://youtu.be/W78tkGKWY3k) | Uploaded; verify Unlisted or Public and logged-out access |
+| 11 | Video 3 corrected transcript | [transcript-video-3.txt](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/transcript-video-3.txt) | Upload corrected final transcript |
+| 12 | Launch-post draft | [launch-post.md](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/launch-post.md) | Published |
+| 13 | AI-component pointer | `ai_component.py::request_challenge`; validation evidence: `docs/validation-and-ai-use.md` | Implemented; Purdue and independent-system evidence recorded |
+| 14 | Cold-run / access confirmation | [cold-run-log.md](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/cold-run-log.md) | Clean-download self-run recorded; complete access checks below |
 
-**Private-repository access confirmation:** _Complete after granting the instructional team access._
-
-**Video timestamp index:** _Add timestamps for every required element after recording._
+**Repository and video access confirmation:** _Complete after opening the repository and all three videos in a logged-out browser._
 
 | Video | Final title | Duration | Timestamped evidence index |
 | --- | --- | --- | --- |
-| 1 | _Complete_ | _Complete; maximum 6:00_ | AI use; checked output; disposition; conclusion |
-| 2 | _Complete_ | _Complete; maximum 10:00_ | README cold run; architecture; handoff; changed-input test; limitation |
-| 3 | _Complete_ | _Complete; maximum 8:00_ | Live system opening; decision; conditions; risks; triggers; committee ask |
+| 1 | AI Use and Research Evolution | 4:00 | 0:00 AI disclosure and ownership; 0:43 decision; 1:11 Purdue output and qualification; 1:57 Claude output and qualification; 2:47 changed-capex check; 3:36 conclusion |
+| 2 | Technical Walkthrough | 6:21 | 0:04 AI disclosure; 0:25 README/launcher; 1:33 nine tests; 2:09 dashboard decision; 2:58 `core.py`; 3:40 stress/constraint; 4:20 locked record; 5:48 limitations |
+| 3 | Committee Presentation | 6:13 | 0:00 live dashboard and AI disclosure; 1:30 corporate evidence; 2:23 ETF evidence; 3:03 date/lineage failure; 3:47 locked record; 4:57 reversal triggers; 5:41 committee conclusion |
+
+## Frozen-file checklist
+
+- [ ] I opened every repository link while logged out.
+- [ ] I opened every YouTube link while logged out and confirmed it is Unlisted or Public, never Private.
+- [ ] The three corrected transcripts above match the final uploaded videos.
+- [ ] The linked README, decision memo, validation record, visible output, and videos contain consistent dates, figures, and decisions.
+- [ ] I attached the same final `decision-memo.md` and `validation-and-ai-use.md` files to Brightspace and saved the submission receipt.
