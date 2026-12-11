@@ -4,7 +4,7 @@ This file maps the prior-project feedback and capstone rubric to concrete change
 
 | Feedback issue | Capstone remediation | Evidence location | Status |
 | --- | --- | --- | --- |
-| Capex fade was the highest-risk untested Project 1 input | Corporate gate explicitly fails until the 62% to 24% capex-fade assumption is tested in a new precommitted run | `core.py`, validation record | Awaiting my AI-off prediction and run |
+| Capex fade was the highest-risk untested Project 1 input | Completed a precommitted AI-off changed-input run on a recovered reconstruction; the corporate gate remains closed because the original Project 1 input is unavailable | `recovered_project1/`, `core.py`, validation record | Completed with recovered-reconstruction limitation |
 | Project 2 pilot had more risk for a four-basis-point edge | Replaced the pilot recommendation with a 50-bp return-margin and no-excess-volatility policy | `core.py::portfolio_component`, decision memo | Implemented; default result is no pilot |
 | Proposal stresses did not challenge the benchmark | Reruns proposal and equal-weight benchmark with differential turnover/cost, return, correlation, and constraint stresses | `core.py::portfolio_stress_tests`, app table | Implemented and tested |
 | Fixture data lacked underlying provenance | Added source register and explicit source-lineage stop gate; no fixture is described as source-complete | `data/source-register.md`, `core.py` | Must replace with documented exports before approval |

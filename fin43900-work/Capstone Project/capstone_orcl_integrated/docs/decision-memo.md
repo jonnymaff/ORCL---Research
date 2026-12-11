@@ -8,7 +8,7 @@
 
 **Action:** Do not initiate ORCL or pilot the defensive-factor ETF sleeve. A future ETF pilot may be reconsidered only for a defined 90-day observation period with a monthly committee review, a 10% initial sleeve limit, and a predeclared advance to 20% only after every gate below passes.
 
-**System decision:** **Defer / revise** the integrated system for decision use. Authorize a repair and rerun only: refresh investment inputs to a documented common decision date, complete source lineage, execute the precommitted capex-fade validation, and then revisit approval.
+**System decision:** **Defer / revise** the integrated system for decision use. Authorize a repair and rerun only: refresh investment inputs to a documented common decision date, complete source lineage, recover or independently validate the original Project 1 input, and then revisit approval.
 
 ## Finance judgment
 
@@ -22,7 +22,7 @@ The integration is a gate, not a blended score. Corporate valuation and cash-con
 
 The interface audit fails: Project 1 is dated 2026-10-16 and Project 2 is dated 2025-12-31. A date difference can change the market price, expected-return inputs, signal, and economic context. The system also marks source lineage incomplete because the ETF fixture identifies itself as a classroom fixture rather than a documented vendor/source export.
 
-The system therefore cannot establish a current fair value, live portfolio return, or investment recommendation. It cannot prove that the FCFF recovery assumed by the valuation model will occur. The highest-risk corporate assumption is the capex/revenue fade from 62% to 24%; it remains a failed gate until a precommitted AI-off changed-input test runs through the original Project 1 engine.
+The system therefore cannot establish a current fair value, live portfolio return, or investment recommendation. It cannot prove that the FCFF recovery assumed by the valuation model will occur. The highest-risk corporate assumption is the capex/revenue fade from 62% to 24%. A precommitted AI-off changed-input run was completed on the recovered reconstruction and produced the predicted lower-value direction, but it cannot validate the lost original Project 1 input or turn the corporate gate into an approval.
 
 ## Benchmark and sensitivity result
 
@@ -42,4 +42,4 @@ The system reruns both the proposal and equal-weight benchmark for every stress.
 | Interface integrity | Common as-of date, units, currency, source version | Refreshed portfolio fixture passes common-date and lineage audit |
 | AI output quality | Exact prompt, raw outputs, guard results, comparison, and source checks | Any unsupported output is rejected or qualified before use |
 
-**Committee ask:** authorize the data refresh, capex-fade validation, and cold review; do not authorize ORCL initiation, ETF pilot, or system approval until those conditions are met.
+**Committee ask:** authorize the data refresh, original-input recovery or independent validation, and cold-review follow-through; do not authorize ORCL initiation, ETF pilot, or system approval until those conditions are met.

@@ -2,7 +2,7 @@
 
 **Command:** `python -m unittest discover -s tests -v`, then `python -m streamlit run app.py`  
 **Default controls:** maximum ETF position 35%; trading cost 10 basis points  
-**Machine-check status:** three deterministic unit tests pass. The canonical machine-readable copy is [`../output/visible_output.json`](../output/visible_output.json).
+**Machine-check status:** nine deterministic unit tests pass. The canonical machine-readable copy is [`../output/visible_output.json`](../output/visible_output.json).
 
 | Output | Result |
 | --- | ---: |
@@ -10,7 +10,7 @@
 | ORCL base value per share | $19.42 |
 | ORCL downside/base/upside valuation range | $(12.96) / $19.42 / $44.06 |
 | ORCL base FCFF | $(21,750.2)m |
-| Capex-fade validation | FAIL / not yet independently tested |
+| Capex-fade validation | Completed AI-off changed-input run on recovered reconstruction; original Project 1 input remains unavailable |
 | Proposal net return / volatility | 6.75% / 9.77% |
 | Equal-weight net return / volatility | 6.72% / 9.56% |
 | Proposal return edge / excess volatility | 2.7 bps / 21 bps |
