@@ -30,27 +30,6 @@ The first launch may take a few minutes while Streamlit installs. If it stops, k
 
 The date mismatch is intentionally retained as the required cross-component failure test. It is not treated as an independent confirmation or silently normalized away. System approval also remains blocked when either the corporate gate or the risk-adjusted benchmark gate fails; repairing one interface field cannot turn a failed investment decision into an approval.
 
-## Run locally
-
-For the one-click Windows route, use `run_app.bat` above. To run commands manually, open PowerShell at the repository root
-(the folder named `ORCL---Research`). Run every command below from the folder containing
-this README, `app.py`, and `requirements.txt`:
-
-```powershell
-Set-Location ".\fin43900-work\Capstone Project\capstone_orcl_integrated"
-Get-ChildItem README.md, app.py, requirements.txt, tests
-```
-
-The confirmation command should list all four items. Then run:
-
-```powershell
-python -m pip install -r requirements.txt
-python -m unittest discover -s tests -v
-python -m streamlit run app.py
-```
-
-The visible output is the running dashboard. With the default controls (35% ETF maximum position; 10 bps trading cost), it shows a 0% ORCL sleeve, a passing Project 2 ETF mandate, and a failing date-interface test. Tighten the ETF maximum position to 30% to reproduce the Project 2 mandate failure; this is not yet the capstone Locked Changed-Input Record.
-
 ## Repository map
 
 | Path | Purpose |
