@@ -69,7 +69,7 @@ The visible output is the running dashboard. With the default controls (35% ETF 
 | `data/source-register.md` | Input provenance, as-of boundary, and interface contract |
 | `output/visible_output.json` | Openable executed-output artifact with material inputs and decision |
 | `docs/cold-run-log.md` | Cold-review evidence to complete before submitting |
-| `docs/technical-verification.md` | AI-assisted local test and application-availability log; not a substitute for the required cold run |
+| `data/technical-verification.md` | AI-assisted local test and application-availability log; not a substitute for the required cold run |
 
 ## AI component and validation
 
