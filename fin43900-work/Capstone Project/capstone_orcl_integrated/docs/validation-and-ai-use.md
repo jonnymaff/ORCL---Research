@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | ORCL valuation | Project 1 FCFF workbench and visible output | 2026-10-16 | Cash, debt, and preferred/other claims were checked against the cited 10-Q. The 3,031.5m share count is not the diluted EPS-note basis and remains unresolved |
 | ETF return, volatility, expense, signal fixture | Project 2 CSV | 2025-12-31 | Fixture file is not the underlying source; replace with retained vendor/primary-source exports |
-| Integrated decision | `core.py::integration_result` | Run time | Cannot approve while dates differ or lineage is incomplete |
+| Integrated decision | `core.py::integration_result` | Run time | System approval remains blocked: the corporate and ETF components use different as-of dates, and the ETF fixture lacks underlying source lineage |
 
 | Project 1 bridge input | Value ($m except shares) | Accession / filing page / definition | Verified by me |
 | --- | ---: | --- | --- |
