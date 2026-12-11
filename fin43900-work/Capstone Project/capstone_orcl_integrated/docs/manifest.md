@@ -5,7 +5,7 @@ The Markdown files attached to Brightspace must be the same frozen files linked 
 | Row | Required item | Location | Status |
 | ---: | --- | --- | --- |
 | 1 | Repository | [ORCL---Research](https://github.com/jonnymaff/ORCL---Research) | Published; verify logged-out access |
-| 2 | README and runnable source | [Capstone README](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/README.md) | Published; verify README is present and opens |
+| 2 | README and runnable source | [Capstone README](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/README.md) |Published; parent Capstone Project README is the submission entry point and opens successfully |
 | 3 | Visible executed output | [visible_output.json](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/output/visible_output.json) | Published |
 | 4 | Decision memo | [decision-memo.md](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/decision-memo.md) | Published |
 | 5 | Validation and AI-use record | [validation-and-ai-use.md](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/validation-and-ai-use.md) | Published |
