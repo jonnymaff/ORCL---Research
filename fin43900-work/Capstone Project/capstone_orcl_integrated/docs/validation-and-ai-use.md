@@ -55,9 +55,9 @@ This must be a **new capstone record**, not the Project 2 position-cap scenario.
 | Expected decision effect | I expect the committee action to remain watch/defer. |
 | Immutable prediction commit SHA and URL | [pre-run prediction](https://github.com/jonnymaff/ORCL---Research/commit/a9055f4590cab0cee2f89a745fcbf4872954a061) |
 | Before-output path / screenshot | [Baseline](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/project1_oracle/recovered_project1/output/Baseline_before_capex_fade.json) |
-| Command: python recovered_project1\run_base_case.py --input recovered_project1\data\processed\Oracle_inputs.changed_capex.json --output recovered_project1\output\changed_capex_fade_output.json
-Environment: Environment: Visual Studio Code (VS Code) on Windows; integrated PowerShell terminal; Python 3.13; local recovered_project1 folder.
-Run timestamp: December 10, 2026, 5:00pm 12/10/26. |
+| Exact command, environment, and timestamp | Command: `python recovered_project1\run_base_case.py --input recovered_project1\data\processed\Oracle_inputs.changed_capex.json --output
+  recovered_project1\output\changed_capex_fade_output.json`<br>Environment: Visual Studio Code on Windows; integrated PowerShell terminal; Python 3.13; local `recovered_project1` folder.<br>Run
+  timestamp: December 10, 2026, 5:50 PM. |
 | After-output path / screenshot | https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/data/changed_capex_fade_output.json |
 | Actual direction and decision effect |FCFF was lower from 2028 onward, and estimated value per share fell from $19.42 to $17.04. This matched my expectation. I expect the recommendation to remain watch/defer; the output does not report a committee action. |
 | Reconciliation or failure diagnosis |The output used the new capex ratios. 2027 cash flow stayed the same because that year’s ratio didn’t change. Higher capex in later years lowered cash flow and value, as expected, and the balance sheet still balances. |
