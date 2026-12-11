@@ -8,14 +8,13 @@ from __future__ import annotations
 
 import json
 import os
+import re
 from urllib import request
 
 
 REQUIRED_KEYS = {"risk", "why_it_matters", "test"}
-FORBIDDEN_TERMS = {
-    "buy", "sell", "hold", "guaranteed", "target price", "allocation",
-    "invest", "investment recommendation", "should purchase", "should avoid",
-}
+FORBIDDEN_WORDS = {"buy", "sell", "hold", "guaranteed", "invest"}
+FORBIDDEN_PHRASES = {"target price", "allocation", "investment recommendation", "should purchase", "should avoid"}
 
 CHALLENGE_SCHEMA = {
     "type": "object",
@@ -49,7 +48,10 @@ def guard(raw: str) -> dict[str, str]:
     if any(not value or len(value) > 600 for value in cleaned.values()):
         raise ValueError("AI response fields must be non-empty and at most 600 characters.")
     text = " ".join(cleaned.values()).lower()
-    if any(term in text for term in FORBIDDEN_TERMS):
+    # Match advice verbs as whole words: e.g., block "hold the shares" but
+    # allow non-advice finance wording such as "holding all else fixed".
+    has_forbidden_word = any(re.search(rf"\b{re.escape(word)}\b", text) for word in FORBIDDEN_WORDS)
+    if has_forbidden_word or any(phrase in text for phrase in FORBIDDEN_PHRASES):
         raise ValueError("AI response contains prohibited investment-advice language.")
     return cleaned
 
