@@ -8,7 +8,7 @@
 
 | Component | Current source | As-of | Limitation / required repair |
 | --- | --- | --- | --- |
-| ORCL valuation | Project 1 FCFF workbench and visible output | 2026-10-16 | Verify the accession, page, and definition for every bridge input before final submission |
+| ORCL valuation | Project 1 FCFF workbench and visible output | 2026-10-16 | Cash, debt, and preferred/other claims were checked against the cited 10-Q. The 3,031.5m share count is not the diluted EPS-note basis and remains unresolved |
 | ETF return, volatility, expense, signal fixture | Project 2 CSV | 2025-12-31 | Fixture file is not the underlying source; replace with retained vendor/primary-source exports |
 | Integrated decision | `core.py::integration_result` | Run time | Cannot approve while dates differ or lineage is incomplete |
 
@@ -45,17 +45,6 @@ This must be a **new capstone record**, not the Project 2 position-cap scenario.
 3. I expect the alternative path to make cash flow lower in the years with higher capex. That should make the company’s estimated value per share lower than the baseline.
 4. I expect the committee action to remain watch/defer.
    
-
-
-### Sequence
-
-1. Save a baseline output from the unchanged Project 1 engine.
-2. Complete only the pre-run fields below, in my own words.
-3. Commit and push the completed pre-run record to GitHub; paste that immutable commit link below.
-4. With AI still closed, make the single predeclared input change and run the original Project 1 engine once.
-5. Preserve the changed output, then complete the post-run fields. I add results and reconciliation; I do not rewrite the pre-run prediction.
-
-
 | Required field | Record |
 | --- | --- |
 | Highest-risk input | Capex/revenue fade in the Project 1 valuation model. This is fixed for this record; do not substitute a different Project 2 constraint test. |
@@ -80,8 +69,7 @@ Save the exact raw outputs in an unedited local or repository evidence file with
 | System | Provider/model/version | Interaction date/time | Exact prompt | Raw-output location | Guard result | Source check | Disposition and why |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | Purdue GenAI Studio / gemma4:26b-a4b | 6:50pm 12/10/26 | [ai_component.py::prompt_for](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/ai_component.py) | [Output txt](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/output/ai-output-purdue.txt) | Passed | Verified the base FCFF of $(21,750.2)m and observed market price of $128.23 against output/visible_output.json | Qualified: the output identified a testable FCFF/valuation concern, so I checked the cited FCFF and market-price and retained only the proposed verification question |
-| B |Claude Sonnet 5.5 | 7:18pm 12/10/26 | Same prompt | [Raw output](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/ai-output-independent-retry.txt) | Passed | Verified the base FCFF of $(21,750.2)m and observed market price of $128.23 against output/visible_output.json. Confirmed the interface test is FAIL in the app. The
-claim that the gap may be a modeling artifact is a hypothesis, not verified evidence. | Qualified: I retained the proposed interface and FCFF-sensitivity checks, but did not treat the model-artifact explanation as a verified conclusion. |
+| B | Claude Sonnet 5.5 | 7:18pm 12/10/26 | Same prompt | [Raw output](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/ai-output-independent-retry.txt) | Passed | Verified the base FCFF of $(21,750.2)m and observed market price of $128.23 against output/visible_output.json. Confirmed the interface test is FAIL in the app. The claim that the gap may be a modeling artifact is a hypothesis, not verified evidence. | Qualified: I retained the proposed interface and FCFF-sensitivity checks, but did not treat the model-artifact explanation as a verified conclusion. |
 
 ### Comparison reflection
 
@@ -98,10 +86,11 @@ The Purdue model said to test whether the forecast FCFF turnaround could overcom
 
 | Priority | Failure mode | Decisive test | Response |
 | ---: | --- | --- | --- |
-| 1 | Capex fade is unsupported | Precommitted changed-input run in original Project 1 engine | Hold ORCL capacity at 0% |
+| 1 | Capex fade is unsupported | Completed AI-off changed-input run on the recovered reconstruction; original Project 1 input remains unavailable | Hold ORCL capacity at 0% |
 | 2 | ETF fixture lacks source lineage / common date | Retained source exports and common-date rerun | Hold pilot at 0% |
 | 3 | AI output is unsupported | Guard plus named-source check and second-system comparison | Reject or qualify the output |
 
 ## Cold-run evidence
 
-Complete [cold-run-log.md]([cold-run-log.md](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/cold-run-log.md)) with an independent reviewer's environment, exact command, elapsed time, first failure, resolution, and visible-output location. The final package must not describe a planned run as completed.
+ A clean-download self-run is recorded in [cold-run-log.md](https://github.com/jonnymaff/ORCL---Research/blob/main/fin43900-work/Capstone%20Project/capstone_orcl_integrated/docs/cold-run-
+ log.md). It found the initial parent-folder path problem; the top-level launcher and README were then corrected, and the rerun passed.
