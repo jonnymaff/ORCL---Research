@@ -1,0 +1,51 @@
+{
+  "reconstruction_status": "Rebuilt from the surviving Project 1 visible output and source documents; not the lost original oracle_inputs.json.",
+  "recovery_sources": {
+    "frozen_output": "../../../../output/visible_output.json in jonnymaff/ORCL---Research",
+    "engine": "../../../../model/analysis.py in jonnymaff/ORCL---Research",
+    "historical_source_note": "Oracle FY2026 Form 10-K values retained in Oracle-research/Oracle_lab_10_proforma.md"
+  },
+  "meta": {
+    "valuation_date": "2026-10-16",
+    "units": "USD millions except per-share amounts and percentages"
+  },
+  "historical_base_fy2026": {
+    "revenue": 67357.0,
+    "ebit": 22444.0,
+    "capex": 55663.0,
+    "net_ppe": 99957.0,
+    "cash": 31289.0,
+    "debt": 129541.0,
+    "other_assets": 130513.0,
+    "other_liabilities": 89710.0,
+    "equity": 42508.0
+  },
+  "base_assumptions": {
+    "revenue_growth": [0.22, 0.16, 0.12, 0.09, 0.07],
+    "ebit_margin": [0.305, 0.307, 0.31, 0.315, 0.32],
+    "capex_to_revenue": [0.62, 0.5, 0.39, 0.3, 0.24],
+    "da_to_opening_ppe": 0.093,
+    "incremental_noa_to_revenue_change": 0.01,
+    "tax_rate": 0.2,
+    "minimum_cash": 15000.0,
+    "cash_sweep_threshold": 30000.0,
+    "debt_interest_rate": 0.035,
+    "wacc": 0.1193625,
+    "terminal_growth": 0.025,
+    "terminal_capex_to_revenue": 0.2,
+    "terminal_incremental_noa_to_revenue_change": 0.01
+  },
+  "valuation_date_bridge": {
+    "market_price": 128.23,
+    "cash": 37077.0,
+    "debt": 134522.0,
+    "other_claims": 4954.0,
+    "diluted_shares": 3031.501149
+  },
+  "frozen_reference_output": {
+    "base_per_share": 19.42,
+    "base_fcff_2027": -21750.2,
+    "terminal_value_share": 1.0414,
+    "note": "Use this only to check the reconstructed base run. Downside/upside inputs were not recoverable from the surviving files."
+  }
+}
